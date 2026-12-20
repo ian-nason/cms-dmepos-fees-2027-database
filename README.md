@@ -27,4 +27,6 @@ Queries return bounded samples; remote scans can still occur. Preserve CMS attri
 | `fees_dme27_a_cb7261731f1e_5` | DMEPEN27_JAN.csv | 50 |
 | `fees_dme27_a_cb7261731f1e_6` | DMEPOS27_JAN.csv | 3538 |
 
+Immutable release: https://huggingface.co/datasets/Nason/cms-dmepos-fees-2027-database/tree/42b98e81e4fa1aea1f5b0c6baa164cd13eae98e7
+
 The build uses one thread, bounded memory/spill and a 5 GiB reserve. The original source archive is retained. Reproduction uses the included builder and frozen inventory from this checkout (`build_fees2027.py` reads `cms-all-fee-links.json` beside it); no builder publishes. BACKLOG.json records remaining scope, including the later 2027 quarters once CMS lists them.
