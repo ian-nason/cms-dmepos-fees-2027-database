@@ -1,0 +1,16 @@
+[
+  {
+    "title": "DME27-A",
+    "url": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule/dme27",
+    "sha256": "e3cb3ccc8ca10af3e7c9425f0122f61958eb3eb365e8b17fd7cd7afff7937a70",
+    "downloads": [
+      {
+        "title": "DME27-A",
+        "url": "https://www.cms.gov/files/zip/dme27.zip"
+      }
+    ],
+    "listed_on": "https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule",
+    "listed_as_of": "2026-12-20",
+    "note": "Source availability: listed on the official CMS DMEPOS fee schedule page as of December 20, 2026. Effective date: the DME27-A schedule applies to dates of service beginning January 1, 2027. Later 2027 quarterly editions (DME27-B/C/D) were not yet listed as of this inventory date."
+  }
+]

@@ -1,0 +1,40 @@
+repo: Nason/cms-dmepos-fees-2027-database
+file: cms-dmepos-fees-2027.duckdb
+pretty_name: CMS DMEPOS Fee Schedules 2027
+license: other
+license_name: us-government-works-cms-notices
+license_link: https://www.usa.gov/government-works
+tags: [medicare, cms, dmepos, fee-schedule, hcpcs]
+size_category: 10K<n<100K
+intro: |
+  Complete recognized CSV products in the official DME27-A (January 2027) DMEPOS fee schedule
+  archive: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former
+  CBA ZIP crosswalks, rural ZIP list, and January PEN rates. 2027 only, and currently the January
+  (DME27-A) edition only: later 2027 quarterly editions were not listed by CMS as of
+  December 20, 2026.
+
+  **Source availability versus effective date.** The DME27-A archive was listed on the official
+  CMS DMEPOS fee schedule page and retrieved in December 2026; its rates take effect for dates of
+  service beginning January 1, 2027. The 2026 fee schedules remain a separate, unchanged product
+  (`cms-dmepos-fees-2026`).
+
+  Rates are payment schedules, not observed utilization or spending, and do not establish
+  individual coverage. Quarter and revision context matters; never sum different schedules,
+  modifiers, geographic rates or quarters. Wide CSV state columns preserve rural/nonrural and
+  source distinctions. TXT, XLSX and PRN alternatives are retained in the source ZIP but are not
+  counted as additional tables. Original headers and every source record, preamble, note and blank
+  row are preserved in provenance and _source_rows. Third-party HCPCS/CPT descriptions and notices
+  remain subject to their source terms.
+
+  [Official CMS source](https://www.cms.gov/medicare/payment/fee-schedules/dmepos/dmepos-fee-schedule).
+  The original ZIP, immutable SHA256 manifests and full validation records accompany this release.
+  Independent CSV parsing was compared with all database cells; every source CSV record is
+  reconstructible from _source_rows. Technical metadata/audit tables are excluded from catalog counts.
+quick_start_sql: |
+  SELECT HCPCS, Mod, Description
+  FROM db.fees_dme27_a_cb7261731f1e_6   -- DMEPOS27_JAN.csv
+  LIMIT 5;
+footer: |
+  Preserve CMS attribution and original third-party notices; no blanket CC0 claim. No patient-level
+  restricted claims or employer data were used. Build pipeline and documentation:
+  https://github.com/ian-nason/cms-dmepos-fees-2027-database

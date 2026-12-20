@@ -1,0 +1,9 @@
+{
+  "this_artifact": "Complete recognized CSV products in the official DME27-A (January 2027) DMEPOS fee schedule archive: DMEPOS rates, former CBA rates, national mail-order diabetic testing supplies, former CBA ZIP crosswalks, rural ZIP list, and January PEN rates. 2027 only, and currently the January (DME27-A) edition only: later 2027 quarterly editions were not listed by CMS as of December 20, 2026. The DME27-A source was listed and retrieved in December 2026; its rates take effect for dates of service beginning January 1, 2027.",
+  "remaining": [
+    "DME27-B, DME27-C and DME27-D quarterly editions: add when CMS lists them (not yet listed as of 2026-12-20).",
+    "Fee schedule vintages before 2027 are covered by cms-dmepos-fees-2026 and earlier checkpoints, not here.",
+    "A datapond registry entry for cms-dmepos-fees-2027 is required before datapond clients can connect by id."
+  ],
+  "exclusions": "Restricted claims, patient-level and employer/internal data excluded; documents linked/retained as documents; duplicate format representations (TXT/XLSX/PRN/PDF of the same products) not double-counted."
+}
